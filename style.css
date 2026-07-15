@@ -1,0 +1,149 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#121212;
+color:white;
+}
+
+.container{
+display:flex;
+height:calc(100vh - 90px);
+}
+
+.sidebar{
+width:240px;
+background:black;
+padding:20px;
+}
+
+.sidebar h2{
+margin-bottom:30px;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:15px 0;
+cursor:pointer;
+transition:.3s;
+font-size:18px;
+}
+
+.sidebar li:hover{
+color:#1DB954;
+padding-left:8px;
+}
+
+.sidebar i{
+margin-right:10px;
+}
+
+.main{
+flex:1;
+padding:30px;
+overflow:auto;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+margin-top:25px;
+}
+
+.card{
+width:200px;
+background:#181818;
+padding:15px;
+border-radius:12px;
+transition:.3s;
+cursor:pointer;
+}
+
+.card:hover{
+background:#282828;
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.card p{
+margin-top:6px;
+color:gray;
+}
+
+.player{
+
+height:90px;
+
+background:black;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:20px;
+
+border-top:1px solid #333;
+
+}
+
+.player button{
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#1DB954;
+
+color:white;
+
+font-size:22px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.player button:hover{
+
+background:#18a64a;
+
+transform:scale(1.1);
+
+}
+
+.song-info{
+
+margin-left:30px;
+
+}
+
+.song-info p{
+
+color:gray;
+
+font-size:14px;
+
+}
